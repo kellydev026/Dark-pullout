@@ -1,0 +1,8 @@
+
+body{background:#050b18;color:#fff;font-family:Arial;padding:20px}
+header{display:flex;justify-content:space-between}
+span{color:#1e90ff}
+.box{background:#0c1538;padding:20px;border-radius:8px;max-width:350px;margin:auto}
+input,button{width:100%;padding:10px;margin:5px 0}
+button{background:#1e90ff;border:none;color:white}
+a{color:#1e90ff}
